@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>VeriBulletin - All 20 Public Bulletin Feeds</title>
+    <docs>http://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Safety &amp; Health" title="Safety &amp; Health">
+      <outline text="Home Medical Device Recalls" title="Home Medical Device Recalls" type="rss" xmlUrl="https://devicerecalls.veribulletin.com/feed.xml" htmlUrl="https://devicerecalls.veribulletin.com/"/>
+      <outline text="Pool &amp; Splash Pad Safety" title="Pool &amp; Splash Pad Safety" type="rss" xmlUrl="https://poolsafety.veribulletin.com/feed.xml" htmlUrl="https://poolsafety.veribulletin.com/"/>
+      <outline text="Compounding Pharmacy" title="Compounding Pharmacy" type="rss" xmlUrl="https://compounding.veribulletin.com/feed.xml" htmlUrl="https://compounding.veribulletin.com/"/>
+      <outline text="UK PRoW Closures" title="UK PRoW Closures" type="rss" xmlUrl="https://ukprow.veribulletin.com/feed.xml" htmlUrl="https://ukprow.veribulletin.com/"/>
+      <outline text="ParkWater" title="ParkWater" type="rss" xmlUrl="https://parkwater.veribulletin.com/feed.xml" htmlUrl="https://parkwater.veribulletin.com/"/>
+      <outline text="Greenways &amp; Bike Trail Detours" title="Greenways &amp; Bike Trail Detours" type="rss" xmlUrl="https://greenways.veribulletin.com/feed.xml" htmlUrl="https://greenways.veribulletin.com/"/>
+      <outline text="Retracted Open Datasets" title="Retracted Open Datasets" type="rss" xmlUrl="https://retracteddata.veribulletin.com/feed.xml" htmlUrl="https://retracteddata.veribulletin.com/"/>
+    </outline>
+    <outline text="Standards &amp; Tech" title="Standards &amp; Tech">
+      <outline text="ANSI Standards Action" title="ANSI Standards Action" type="rss" xmlUrl="https://standards.veribulletin.com/feed.xml" htmlUrl="https://standards.veribulletin.com/"/>
+      <outline text="Strict-CC0 3D Scans" title="Strict-CC0 3D Scans" type="rss" xmlUrl="https://cc0-3d.veribulletin.com/feed.xml" htmlUrl="https://cc0-3d.veribulletin.com/"/>
+      <outline text="Frost Laws" title="Frost Laws" type="rss" xmlUrl="https://frostlaws.veribulletin.com/feed.xml" htmlUrl="https://frostlaws.veribulletin.com/"/>
+      <outline text="Australia Trades AMR" title="Australia Trades AMR" type="rss" xmlUrl="https://au-trades.veribulletin.com/feed.xml" htmlUrl="https://au-trades.veribulletin.com/"/>
+      <outline text="UK MCA M-Notices" title="UK MCA M-Notices" type="rss" xmlUrl="https://mca-notices.veribulletin.com/feed.xml" htmlUrl="https://mca-notices.veribulletin.com/"/>
+      <outline text="ROCm GFX Matrix" title="ROCm GFX Matrix" type="rss" xmlUrl="https://rocm-matrix.veribulletin.com/feed.xml" htmlUrl="https://rocm-matrix.veribulletin.com/"/>
+      <outline text="Board Game Errata" title="Board Game Errata" type="rss" xmlUrl="https://bg-errata.veribulletin.com/feed.xml" htmlUrl="https://bg-errata.veribulletin.com/"/>
+    </outline>
+    <outline text="Environment &amp; Transit" title="Environment &amp; Transit">
+      <outline text="Dark Sky &amp; LED Skyglow" title="Dark Sky &amp; LED Skyglow" type="rss" xmlUrl="https://darksky.veribulletin.com/feed.xml" htmlUrl="https://darksky.veribulletin.com/"/>
+      <outline text="Apostille &amp; e-Apostille" title="Apostille &amp; e-Apostille" type="rss" xmlUrl="https://apostille.veribulletin.com/feed.xml" htmlUrl="https://apostille.veribulletin.com/"/>
+      <outline text="Accessible Live Arts &amp; Museums" title="Accessible Live Arts &amp; Museums" type="rss" xmlUrl="https://accessiblearts.veribulletin.com/feed.xml" htmlUrl="https://accessiblearts.veribulletin.com/"/>
+      <outline text="Clean-Heat Subsidies" title="Clean-Heat Subsidies" type="rss" xmlUrl="https://heatrebates.veribulletin.com/feed.xml" htmlUrl="https://heatrebates.veribulletin.com/"/>
+      <outline text="Spray Window &amp; Cutoffs" title="Spray Window &amp; Cutoffs" type="rss" xmlUrl="https://spraywindow.veribulletin.com/feed.xml" htmlUrl="https://spraywindow.veribulletin.com/"/>
+      <outline text="UK River Low-Flow &amp; S57" title="UK River Low-Flow &amp; S57" type="rss" xmlUrl="https://lowflow.veribulletin.com/feed.xml" htmlUrl="https://lowflow.veribulletin.com/"/>
+    </outline>
+  </body>
+</opml>

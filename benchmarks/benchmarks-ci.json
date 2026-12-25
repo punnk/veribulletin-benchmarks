@@ -1,0 +1,1301 @@
+{
+  "schema_version": 1,
+  "service": "veribulletin",
+  "generated_at": "2026-12-25T06:12:51.813Z",
+  "mode": "ci",
+  "ci_suite": {
+    "runner": "node --test",
+    "status": "pass",
+    "total_tests": 710,
+    "suites": 164,
+    "passed": 710,
+    "failed": 0,
+    "skipped": 0,
+    "duration_ms": 5569.06
+  },
+  "summary": {
+    "total_portals": 20,
+    "total_sources": 97,
+    "healthy_portals": 20,
+    "degraded_portals": 0,
+    "total_items": 0
+  },
+  "portals": {
+    "1-01": {
+      "portal_id": "1-01",
+      "slug": "devicerecalls",
+      "short_name": "Home Medical Device Recalls",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "us_openfda",
+          "source_name": "US FDA openFDA Medical Device Recalls",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "uk_mhra",
+          "source_name": "UK MHRA Medical Safety Alerts & Field Safety Notices (OGL v3.0)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "ca_hc",
+          "source_name": "Health Canada Medical Device Recalls & Safety Alerts (OGL Canada)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "au_tga",
+          "source_name": "Australian TGA Database of Recalls, Product Alerts & Corrections (DRAC)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 3,
+        "quick_preset_count": 15,
+        "etl_source_count": 4,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-02": {
+      "portal_id": "1-02",
+      "slug": "poolsafety",
+      "short_name": "Pool & Splash Pad Safety",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 6,
+      "sources": [
+        {
+          "source_id": "nyc_dohmh",
+          "source_name": "NYC Open Data (DOHMH Pool Inspections)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "allegheny_wprdc",
+          "source_name": "WPRDC Allegheny County Health Dept (NEHA SAFE)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "louisville_metro",
+          "source_name": "Louisville Metro Open Data (Pool Inspections)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "sf_datasf",
+          "source_name": "DataSF Aquatic & Pool Facilities",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "fl_doh",
+          "source_name": "Florida DOH Public Swimming Pools",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "maricopa_az",
+          "source_name": "Maricopa County Environmental Services (Aquatic Facilities)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 4,
+        "quick_preset_count": 8,
+        "etl_source_count": 6,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-03": {
+      "portal_id": "1-03",
+      "slug": "compounding",
+      "short_name": "Compounding Pharmacy",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 6,
+      "sources": [
+        {
+          "source_id": "openfda_drug",
+          "source_name": "U.S. FDA openFDA Drug Enforcement (Compounding / Sterile Recalls)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "fda_compounding",
+          "source_name": "U.S. FDA Compounding Inspections, Recalls & Other Actions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "fda_datadashboard",
+          "source_name": "U.S. FDA Data Dashboard & 503B Registered Outsourcing Facilities",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "state_bop_ca",
+          "source_name": "California State Board of Pharmacy Disciplinary Actions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "state_bop_tx",
+          "source_name": "Texas State Board of Pharmacy Disciplinary Actions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "state_bop_ny",
+          "source_name": "New York State Board of Pharmacy Enforcement Actions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 4,
+        "quick_preset_count": 10,
+        "etl_source_count": 6,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-04": {
+      "portal_id": "1-04",
+      "slug": "ukprow",
+      "short_name": "UK PRoW Closures",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 5,
+      "sources": [
+        {
+          "source_id": "dft_dtro",
+          "source_name": "UK DfT Digital Traffic Regulation Orders (D-TRO)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "council_ogl_glos",
+          "source_name": "Gloucestershire County Council PRoW Temporary Closures (OGL v3.0)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "council_ogl_devon",
+          "source_name": "Devon County Council PRoW Path Closures (OGL v3.0)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "council_ogl_suffolk",
+          "source_name": "Suffolk County Council PRoW Temporary TROs (OGL v3.0)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "council_ogl_surrey",
+          "source_name": "Surrey County Council Rights of Way Public Notices (OGL v3.0)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 4,
+        "quick_preset_count": 7,
+        "etl_source_count": 5,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-05": {
+      "portal_id": "1-05",
+      "slug": "parkwater",
+      "short_name": "ParkWater",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 7,
+      "sources": [
+        {
+          "source_id": "minneapolis_mprb",
+          "source_name": "Minneapolis Park & Recreation Board (MPRB) Drinking Fountains",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "toronto_parks",
+          "source_name": "City of Toronto Winter Washrooms & Park Drinking Water (OGL Canada)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "madison_parks",
+          "source_name": "Madison Parks Restrooms Status",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "calgary_open",
+          "source_name": "Open Calgary Parks Plumbing Fixtures (OGL Canada)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "boise_parks",
+          "source_name": "Boise Parks & Recreation Restroom Seasonal Notices",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "seattle_parks",
+          "source_name": "Seattle Parks & Recreation Restroom Seasonal Status",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "nyc_static",
+          "source_name": "NYC Open Data Parks Drinking Fountains (Static Base Only)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 3,
+        "quick_preset_count": 7,
+        "etl_source_count": 7,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-06": {
+      "portal_id": "1-06",
+      "slug": "greenways",
+      "short_name": "Greenways & Bike Trail Detours",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 7,
+      "sources": [
+        {
+          "source_id": "kingcounty_wa",
+          "source_name": "King County Parks Trail Alerts",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "empire_ny",
+          "source_name": "Empire State Trail & Parks & Trails NY Alerts",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "nyc_dot_parks",
+          "source_name": "NYC DOT Bicyclists & Greenway Closures",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "minneapolis_mprb",
+          "source_name": "Minneapolis Park & Recreation Board Trail Notices",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "boston_parks",
+          "source_name": "City of Boston Parks & Greenway Advisories",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "chicago_cdot",
+          "source_name": "Chicago DOT Street & Bikeway Closure Permits",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "montgomery_parks",
+          "source_name": "Montgomery Parks Trail & Greenway Closings",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 3,
+        "quick_preset_count": 7,
+        "etl_source_count": 7,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-07": {
+      "portal_id": "1-07",
+      "slug": "retracteddata",
+      "short_name": "Retracted Open Datasets",
+      "cluster": "A",
+      "cadence": "daily",
+      "source_count": 5,
+      "sources": [
+        {
+          "source_id": "retraction_watch_csv",
+          "source_name": "Crossref Retraction Watch Open Data CSV",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "crossref_retractions",
+          "source_name": "Crossref REST API (Retraction Updates)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "datacite_links",
+          "source_name": "DataCite REST API (Supplement & Dataset DOI Links)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "zenodo_records",
+          "source_name": "Zenodo Public Metadata API",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "dryad_figshare",
+          "source_name": "Dryad & Figshare Public Metadata APIs",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 3,
+        "quick_preset_count": 10,
+        "etl_source_count": 5,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-08": {
+      "portal_id": "1-08",
+      "slug": "standards",
+      "short_name": "ANSI Standards Action",
+      "cluster": "B",
+      "cadence": "weekly",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "ansi_standards_action",
+          "source_name": "ANSI / BSR Standards & Federal Register IBR Notices",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "asme_errata",
+          "source_name": "ASME Standards Public Review, Code Cases & IBR Notices",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "iso_pas",
+          "source_name": "ISO Standards Incorporation by Reference (Non-IT)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "sdo_bulletins",
+          "source_name": "Non-Software SDO Bulletins (Federal Register IBR, NIST, IEEE, AAMI, ASA, ADA, TAPPI)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 5,
+        "etl_source_count": 4,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-09": {
+      "portal_id": "1-09",
+      "slug": "cc0-3d",
+      "short_name": "Strict-CC0 3D Scans",
+      "cluster": "B",
+      "cadence": "weekly",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "smithsonian_3d",
+          "source_name": "Smithsonian 3D Open Access",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "smk_open",
+          "source_name": "Statens Museum for Kunst (SMK Open)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "pri_digital_atlas",
+          "source_name": "PRI Digital Atlas of Ancient Life",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "open_heritage_3d",
+          "source_name": "Open Heritage 3D",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 4,
+        "quick_preset_count": 7,
+        "etl_source_count": 4,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-10": {
+      "portal_id": "1-10",
+      "slug": "frostlaws",
+      "short_name": "Frost Laws",
+      "cluster": "B",
+      "cadence": "daily",
+      "source_count": 6,
+      "sources": [
+        {
+          "source_id": "mdot_mi",
+          "source_name": "Michigan DOT (MDOT) Seasonal Weight Restrictions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "mi_cra_counties",
+          "source_name": "Michigan County Road Association (CRA) Weight Restrictions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "mndot_mn",
+          "source_name": "Minnesota DOT (MnDOT) Seasonal Load Limits",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "wisdot_wi",
+          "source_name": "Wisconsin DOT (WisDOT) Seasonal Weight Restrictions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "nddot_nd",
+          "source_name": "North Dakota DOT (NDDOT) Load Restrictions",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "canada_511",
+          "source_name": "Canadian Provincial 511 Services (BC, ON, AB, MB, SK)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 7,
+        "etl_source_count": 6,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-11": {
+      "portal_id": "1-11",
+      "slug": "au-trades",
+      "short_name": "Australia Trades AMR",
+      "cluster": "B",
+      "cadence": "weekly",
+      "source_count": 7,
+      "sources": [
+        {
+          "source_id": "dewr_amr",
+          "source_name": "Australian Government DEWR & Legislation — Mutual Recognition & AMR",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "wa_dmirs_bulletins",
+          "source_name": "WA DEMIRS Building & Energy Industry Bulletins & Licensing",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "qld_esafe",
+          "source_name": "QLD QBCC, Fair Trading & eSAFE Open Data Bulletins",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "vic_esv_bpc",
+          "source_name": "VIC Energy Safe Victoria (CPD), BPC/Data Vic & Consumer Affairs Victoria",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "nsw_fair_trading",
+          "source_name": "NSW Fair Trading & Service NSW — AMR & Trade Licensing",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "sa_cbs_tas_act_nt",
+          "source_name": "SA, TAS, ACT & NT Trade Licensing & Open Data Bulletins",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "amr_statutory_matrix",
+          "source_name": "Statutory AMR Eligibility & Exemption Sunset Matrix (Curated Legislation)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 9,
+        "etl_source_count": 7,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-12": {
+      "portal_id": "1-12",
+      "slug": "mca-notices",
+      "short_name": "UK MCA M-Notices",
+      "cluster": "B",
+      "cadence": "daily",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "govuk_mca_msn",
+          "source_name": "GOV.UK MCA Merchant Shipping Notices (MSN)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "govuk_mca_mgn",
+          "source_name": "GOV.UK MCA Marine Guidance Notes (MGN)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "govuk_mca_min",
+          "source_name": "GOV.UK MCA Marine Information Notes (MIN)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 7,
+        "etl_source_count": 3,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-13": {
+      "portal_id": "1-13",
+      "slug": "rocm-matrix",
+      "short_name": "ROCm GFX Matrix",
+      "cluster": "B",
+      "cadence": "daily",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "github_rocm_releases",
+          "source_name": "GitHub Releases — ROCm/ROCm & ROCm/TheRock",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "github_pytorch_rocm",
+          "source_name": "GitHub Releases & Issues — pytorch/pytorch (ROCm)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "github_ollama_rocm",
+          "source_name": "GitHub Releases & Issues — ollama/ollama (ROCm / GFX)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "github_vllm_rocm",
+          "source_name": "GitHub Releases & Issues — vllm-project/vllm (ROCm)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 9,
+        "etl_source_count": 4,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-14": {
+      "portal_id": "1-14",
+      "slug": "bg-errata",
+      "short_name": "Board Game Errata",
+      "cluster": "B",
+      "cadence": "daily",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "gmt_rss",
+          "source_name": "GMT Games Recent Additions & Living Rules RSS",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "stonemaier_rss",
+          "source_name": "Stonemaier Games RSS & Rules/FAQ (Conditional ETag)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "leder_github",
+          "source_name": "Leder Games GitHub (LederCards/cards) & Resources",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "bgg_api",
+          "source_name": "BoardGameGeek XML API2 (Optional Bearer Token)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": false,
+        "facet_count": 3,
+        "quick_preset_count": 7,
+        "etl_source_count": 4,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-15": {
+      "portal_id": "1-15",
+      "slug": "darksky",
+      "short_name": "Dark Sky & LED Skyglow",
+      "cluster": "C",
+      "cadence": "weekly",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "globe_at_night",
+          "source_name": "NOIRLab Globe at Night (CC BY 4.0)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "gan_mn_sqm",
+          "source_name": "GaN-MN SQM-LE Network",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "darksky_places",
+          "source_name": "DarkSky International Certified Places",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 6,
+        "etl_source_count": 3,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-16": {
+      "portal_id": "1-16",
+      "slug": "apostille",
+      "short_name": "Apostille & e-Apostille",
+      "cluster": "C",
+      "cadence": "daily",
+      "source_count": 5,
+      "sources": [
+        {
+          "source_id": "hcch_status",
+          "source_name": "HCCH Apostille Convention Status Table & e-APP",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "us_dos_auth",
+          "source_name": "U.S. Department of State Office of Authentications",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "uk_fcdo_legalisation",
+          "source_name": "UK FCDO Legalisation Office (GOV.UK Content API)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "ca_gac_auth",
+          "source_name": "Global Affairs Canada Authentication Services",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "us_states_open",
+          "source_name": "US State Secretaries of State (Conditional .gov & 50-State Baseline)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 6,
+        "etl_source_count": 5,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-17": {
+      "portal_id": "1-17",
+      "slug": "accessiblearts",
+      "short_name": "Accessible Live Arts & Museums",
+      "cluster": "C",
+      "cadence": "daily",
+      "source_count": 6,
+      "sources": [
+        {
+          "source_id": "theatre_access_nyc",
+          "source_name": "Theatre Access NYC (Broadway & Off-Broadway)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "hands_on_nyc",
+          "source_name": "Hands On NYC (ASL Interpreted Theatre)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "stagetext_uk",
+          "source_name": "Stagetext UK (Captioned Theatre & Arts)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "vocaleyes_uk",
+          "source_name": "VocalEyes UK (Audio Described & Touch Tours)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "mn_access",
+          "source_name": "Minnesota Access Calendar (Twin Cities)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "kennedy_center_academy",
+          "source_name": "Folger, Ford's Theatre DC, LA Opera & Cleveland HeArd",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 8,
+        "etl_source_count": 6,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-18": {
+      "portal_id": "1-18",
+      "slug": "heatrebates",
+      "short_name": "Clean-Heat Subsidies",
+      "cluster": "C",
+      "cadence": "daily",
+      "source_count": 5,
+      "sources": [
+        {
+          "source_id": "uk_ofgem_bus",
+          "source_name": "UK DESNZ / Ofgem Boiler Upgrade Scheme (BUS) Statistics",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "ca_nrcan",
+          "source_name": "Natural Resources Canada / ECCC (NHPR, OHPA & Greener Homes)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "ca_provincial",
+          "source_name": "Canadian Provincial Clean-Heat Portals (CleanBC, Ontario HRS)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "fr_service_public",
+          "source_name": "Service-Public.fr — MaPrimeRénov' (F35083)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "de_kfw_beg",
+          "source_name": "KfW — Heizungsförderung für Privatpersonen (BEG 458)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 6,
+        "etl_source_count": 5,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-19": {
+      "portal_id": "1-19",
+      "slug": "spraywindow",
+      "short_name": "Spray Window & Cutoffs",
+      "cluster": "C",
+      "cadence": "2h",
+      "source_count": 2,
+      "sources": [
+        {
+          "source_id": "nws_gridpoints",
+          "source_name": "NOAA National Weather Service Gridpoint Forecast API",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "state_ag_cutoffs",
+          "source_name": "State Departments of Agriculture Herbicide Cutoff Rules (IDOA, MDA, IDALS, OISC, DANR, KDA, AR, ODAFF, NCDA)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 6,
+        "etl_source_count": 2,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    },
+    "1-20": {
+      "portal_id": "1-20",
+      "slug": "lowflow",
+      "short_name": "UK River Low-Flow & S57",
+      "cluster": "C",
+      "cadence": "2h",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "ea_hydrology",
+          "source_name": "Environment Agency Hydrology API (Stations & Flow Readings)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "ukceh_nrfa",
+          "source_name": "UKCEH National River Flow Archive (NRFA Q95 / Q70 Baselines)",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "defra_cals",
+          "source_name": "Defra / Environment Agency CAMS & CALS Water Availability Strategies",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        },
+        {
+          "source_id": "govuk_section57",
+          "source_name": "GOV.UK Drought & Section 57 Spray Irrigation Notices",
+          "status": "configured",
+          "item_count": 0,
+          "http_status": null,
+          "last_verified": null
+        }
+      ],
+      "parser_conformance": {
+        "has_filter_items": true,
+        "has_custom_route": true,
+        "facet_count": 3,
+        "quick_preset_count": 7,
+        "etl_source_count": 4,
+        "has_normalize": true,
+        "has_fetch_source": true
+      },
+      "item_count": 0,
+      "filtered_item_count": 0,
+      "changelog_count": 0,
+      "last_checked": null,
+      "last_verified": null,
+      "health": "ci_verified"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you cite the VeriBulletin source inventory or open bulletin feeds, please cite this catalog."
+title: "VeriBulletin Open Source Catalog & Benchmarks"
+type: dataset
+authors:
+  - name: "VeriBulletin"
+    website: "https://veribulletin.com/"
+    email: "hello@veribulletin.com"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: "CC0-1.0"
+url: "https://veribulletin.com/benchmarks"
+repository-code: "https://github.com/punnk/veribulletin-benchmarks"
