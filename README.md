@@ -51,6 +51,22 @@ node scripts/validate.mjs
 - OpenAPI 3.1 catalog & APIs.json (v0.26, all 20 channels): https://veribulletin.com/apis.json | https://veribulletin.com/openapi.json
 - Agent discovery (A2A v0.3.0 / AOD v0.1 / AGENTS.md): https://veribulletin.com/.well-known/agent-card.json | https://veribulletin.com/.well-known/api-onboarding | https://veribulletin.com/AGENTS.md
 
+## Commercial Pro Channels & Comparison Guides (`/q/`)
+
+Public search, browsing, RSS/Atom/JSON feeds, `.ics` calendars, and keyless OpenAPI 3.1 endpoints are free forever (`$0`); optional Pro (`$6/mo` or `$49/yr`) adds saved watchlist alerts, webhooks, and bulk CSV exports across 9 compliance and operations channels:
+
+| ID | Pro Channel | Incumbent Monitoring / Compliance Tools Replaced | Comparison & Technical Guide (`/q/`) |
+|---|---|---|---|
+| `1-03` | [Compounding Pharmacy Index](https://compounding.veribulletin.com/) | Redica (`$289/doc`), Atlas Compliance (`$59/mo`), Visualping | [FDA Form 483 vs Warning Letter (503A/503B)](https://compounding.veribulletin.com/q/fda-form-483-vs-warning-letter-503a-503b) |
+| `1-08` | [ANSI Standards Action](https://standards.veribulletin.com/) | Accuris (`~$6,000+/yr`), Nimonik (`$500-$2,500/yr`), PageCrawl | [Free ASME & ASHRAE Errata Without Accuris](https://standards.veribulletin.com/q/free-asme-ashrae-errata-without-accuris) |
+| `1-01` | [Home Medical Device Recalls](https://devicerecalls.veribulletin.com/) | ECRI Alerts (`$1,500+/yr`), Visualping, manual 4-agency checks | [FDA Class I Medical Device Recalls Guide](https://devicerecalls.veribulletin.com/q/fda-class-1-medical-device-recalls-guide) |
+| `1-07` | [Retracted Open Datasets](https://retracteddata.veribulletin.com/) | Scite (`$144-$600/yr`), manual Retraction Watch + DataCite checks | [Check Zenodo, Dryad & Figshare Datasets for Retracted Papers](https://retracteddata.veribulletin.com/q/check-zenodo-dryad-figshare-dataset-retracted-paper) |
+| `1-10` | [Frost Laws](https://frostlaws.veribulletin.com/) | Manual 83-county MI CRA checks, Oversize.io | [MDOT All-Season vs County Frost Laws](https://frostlaws.veribulletin.com/q/mdot-all-season-vs-county-frost-laws) |
+| `1-12` | [UK MCA M-Notices](https://mca-notices.veribulletin.com/) | Lloyd's Register Rulefinder, `$600-$2,400+/yr` maritime feeds | [UK MCA MSN vs MGN vs MIN Differences](https://mca-notices.veribulletin.com/q/uk-mca-msn-vs-mgn-vs-min-differences) |
+| `1-18` | [Clean-Heat Subsidies](https://heatrebates.veribulletin.com/) | Manual CA/UK/FR/DE grant portal checks | [Must Apply Before Signing KfW 458 Heat Pump](https://heatrebates.veribulletin.com/q/must-apply-before-signing-kfw-458-heat-pump) |
+| `1-19` | [Spray Window & Cutoffs](https://spraywindow.veribulletin.com/) | DTN, Climate FieldView, Agrian (`$1,000+/yr`), Windy Premium | [2026 Dicamba State Cutoffs & Inversion 85F Cap](https://spraywindow.veribulletin.com/q/2026-dicamba-state-cutoffs-inversion-85f-cap) |
+| `1-20` | [UK River Low-Flow & S57](https://lowflow.veribulletin.com/) | Commercial hydrology dashboards, flood-only apps | [Q95 Headroom, Hands-Off Flow & Section 57](https://lowflow.veribulletin.com/q/q95-headroom-hands-off-flow-section-57) |
+
 ## External Verification & Entity Anchors
 
 - **Zenodo Archival DOI**: https://doi.org/10.5281/zenodo.25624391
