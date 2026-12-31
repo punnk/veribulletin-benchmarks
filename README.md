@@ -48,3 +48,11 @@ node scripts/validate.mjs
 - Benchmarks & source inventory: https://veribulletin.com/benchmarks
 - Machine-readable manifest: https://veribulletin.com/benchmarks.json
 - OPML feed bundle: https://veribulletin.com/feeds.opml
+- OpenAPI 3.1 catalog & APIs.json (v0.26, all 20 channels): https://veribulletin.com/apis.json | https://veribulletin.com/openapi.json
+- Agent discovery (A2A v0.3.0 / AOD v0.1 / AGENTS.md): https://veribulletin.com/.well-known/agent-card.json | https://veribulletin.com/.well-known/api-onboarding | https://veribulletin.com/AGENTS.md
+
+## External Verification & Entity Anchors
+
+- **Zenodo Archival DOI**: https://doi.org/10.5281/zenodo.25624391
+- **APIs.io Provider Profile**: https://apis.io/providers/veribulletin-com/
+- **SaaSHub Profile**: https://www.saashub.com/veribulletin
