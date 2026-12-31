@@ -56,3 +56,4 @@ node scripts/validate.mjs
 - **Zenodo Archival DOI**: https://doi.org/10.5281/zenodo.25624391
 - **APIs.io Provider Profile**: https://apis.io/providers/veribulletin-com/
 - **SaaSHub Profile**: https://www.saashub.com/veribulletin
+- **Postman Public API Network (20 APIs / 108 keyless GET requests)**: https://www.postman.com/punnk-1379198/veribulletin-public-records-compliance-apis/collection/pv7rrek/veribulletin-20-public-records-compliance-apis
